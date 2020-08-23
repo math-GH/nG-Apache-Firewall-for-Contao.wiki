@@ -19,6 +19,9 @@ contao:
         two_factor: enforce_backend
 ```
 siehe: https://community.contao.org/de/showthread.php?75729-2-Faktor-Authentifizierung-f%C3%BCr-User-einrichten
+
+Backup-Codes:
+Die generierten 6zeichen-minus-6Zeichen sind 1mal Codes (wie eine TAN-Liste). Sie können 1Mal (bestehend aus 6Zeichen-Minus-6Zeichen) für den Login als Ersatz zum TOTP-Token verwendet werden. Somit kann man sich auch ohne 2FA-Code-Generierung einloggen und die 2FA-Authentifizierung neu einrichten.
 #### für Frontenduser ("Mitglieder"): Pflicht für alle
 in der Root-Page aktivieren
 
