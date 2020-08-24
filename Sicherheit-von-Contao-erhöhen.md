@@ -16,7 +16,8 @@ config/config.yml bzw. app/config/config.yml:
 ```
 contao:
     security:
-        two_factor: enforce_backend
+        two_factor: 
+            enforce_backend: true
 ```
 siehe: https://community.contao.org/de/showthread.php?75729-2-Faktor-Authentifizierung-f%C3%BCr-User-einrichten
 
